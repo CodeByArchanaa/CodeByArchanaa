@@ -1,9 +1,8 @@
 # Hi 👋, I'm Archana
 
-## 💻 Aspiring Java Full Stack Developer
+## 💻 Aspiring Java Backend Developer(Fresher)
 
 I am passionate about learning and building web applications.
-Currently learning Java, SQL, HTML, CSS and JavaScript.
 
 ## 🚀 Skills
 - Java
@@ -11,11 +10,14 @@ Currently learning Java, SQL, HTML, CSS and JavaScript.
 - HTML
 - CSS
 - JavaScript
+- React.js
 - Servlet
 - JDBC
-- MySQL 
+- Spring Boot
+- MySQL
+  
 
 ## 🎯 Goal
-To start my career as a Java Full Stack Developer and build real-world applications.
+To start my career as a Java Backend Developer and build real-world applications.
 
 
